@@ -12,7 +12,7 @@ import (
 // NewRouter -.
 func NewRouter(app *pbgrpc.Server, u usecase.User, l logger.Interface) {
 	{
-		v1.NewTranslationRoutes(app, u, l)
+		v1.NewUserRoutes(app, u, l)
 	}
 
 	reflection.Register(app)

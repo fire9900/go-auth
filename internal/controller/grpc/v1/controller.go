@@ -1,10 +1,10 @@
 package v1
 
 import (
+	v1 "github.com/fire9900/go-auth/docs/proto/v1"
+	"github.com/fire9900/go-auth/internal/usecase"
+	"github.com/fire9900/go-auth/pkg/logger"
 	"github.com/go-playground/validator/v10"
-	v1 "go-auth/docs/proto/v1"
-	"go-auth/internal/usecase"
-	"go-auth/pkg/logger"
 )
 
 // V1 -.

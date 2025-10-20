@@ -1,6 +1,6 @@
 package persistent
 
-import "go-auth/pkg/postgres"
+import "github.com/fire9900/go-auth/pkg/postgres"
 
 // UserRepo -.
 type UserRepo struct {

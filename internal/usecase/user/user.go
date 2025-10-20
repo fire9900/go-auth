@@ -1,6 +1,6 @@
 package user
 
-import "go-auth/internal/repo"
+import "github.com/fire9900/go-auth/internal/repo"
 
 // UseCase -.
 type UseCase struct {

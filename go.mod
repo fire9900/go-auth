@@ -1,4 +1,4 @@
-module go-auth
+module github.com/fire9900/go-auth
 
 go 1.25.1
 

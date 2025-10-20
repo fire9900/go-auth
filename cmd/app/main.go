@@ -1,8 +1,8 @@
 package main
 
 import (
-	"go-auth/config"
-	"go-auth/internal/app"
+	"github.com/fire9900/go-auth/config"
+	"github.com/fire9900/go-auth/internal/app"
 	"log"
 )
 

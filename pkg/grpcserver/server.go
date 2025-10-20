@@ -4,7 +4,7 @@ package grpcserver
 import (
 	"context"
 	"errors"
-	"go-auth/pkg/logger"
+	"github.com/fire9900/go-auth/pkg/logger"
 	"net"
 
 	"golang.org/x/sync/errgroup"
